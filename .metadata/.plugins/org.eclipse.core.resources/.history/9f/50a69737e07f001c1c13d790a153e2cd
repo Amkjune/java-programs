@@ -1,0 +1,21 @@
+package com.hello;
+
+public class IfExample {
+	
+	public static void main(String arg[]) {
+		
+		int a=21;
+				if (a<=20)
+				{
+					if (a<=10)
+						System.out.println("it lies between 1 to 10");
+					else
+						System.out.println ("it lies between 11 to 20");
+					
+				}
+				else 
+					   System.out.println("it lies above 20");
+		
+	}
+
+}
